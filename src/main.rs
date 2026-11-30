@@ -10,10 +10,13 @@ use std::env;
 use std::path::PathBuf;
 use std::process::{exit, Command};
 
-const CANDIDATES: &[&str] = &["libreoffice","abiword","gedit"];
+const CANDIDATES: &[&str] = &["libreoffice", "abiword", "gedit"];
 
 #[derive(Parser)]
-#[command(name = "sigmaos-craft-word", about = "Craft word processing for SigmaOS")]
+#[command(
+    name = "sigmaos-craft-word",
+    about = "Craft word processing for SigmaOS"
+)]
 struct Cli {
     #[command(subcommand)]
     cmd: Commands,
@@ -60,7 +63,10 @@ fn main() {
         Commands::Status => match pick(None) {
             Some(p) => println!("sigmaos-craft-word: ready — using {}", p.display()),
             None => {
-                eprintln!("sigmaos-craft-word: no backing application found; install one of: {}", CANDIDATES.join(", "));
+                eprintln!(
+                    "sigmaos-craft-word: no backing application found; install one of: {}",
+                    CANDIDATES.join(", ")
+                );
                 exit(1);
             }
         },
