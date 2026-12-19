@@ -1,6 +1,6 @@
 ---
 name: sigmaos-craft-word-maintenance
-description: Maintain SigmaOS-craft-word (system): Craft desktop publishing and word studio for SigmaOS
+description: "Maintain SigmaOS-craft-word (system): Craft desktop publishing and word studio for SigmaOS"
 ---
 
 # SigmaOS-craft-word Maintenance & Parity Skill
